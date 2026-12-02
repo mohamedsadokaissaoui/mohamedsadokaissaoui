@@ -5,7 +5,7 @@
 ![open to](https://img.shields.io/badge/open%20to-internships-6c8ef5?style=flat&labelColor=2d333b)
 
 <p align="center">
-  <img src="./collage.png" width="100%" alt="" />
+  <img src="./collage (3).png" width="100%" alt="" />
   <br>
   <em>a compilation of what I enjoy working on / learning about</em>
 </p>
